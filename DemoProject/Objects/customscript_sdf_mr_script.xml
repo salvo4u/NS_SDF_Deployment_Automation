@@ -1,0 +1,9 @@
+<mapreducescript scriptid="customscript_sdf_mr_script">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SDF MR  Script</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/sdf_pipeline_mr.js]</scriptfile>
+</mapreducescript>

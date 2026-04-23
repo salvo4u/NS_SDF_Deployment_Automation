@@ -1,0 +1,9 @@
+<scheduledscript scriptid="customscript_sdf_pipeline_ss">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SDF pipeline Scheduled Script</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/sdf_pipeline_ss.js]</scriptfile>
+</scheduledscript>

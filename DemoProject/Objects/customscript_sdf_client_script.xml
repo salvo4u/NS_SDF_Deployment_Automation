@@ -1,0 +1,10 @@
+<clientscript scriptid="customscript_sdf_client_script">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SDF pipeline Client Script</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/sdf_pipeline_cs.js]</scriptfile>
+</clientscript>

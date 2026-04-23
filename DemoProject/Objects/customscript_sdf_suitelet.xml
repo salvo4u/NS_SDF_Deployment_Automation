@@ -1,0 +1,10 @@
+<suitelet scriptid="customscript_sdf_suitelet">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SDF pipeline Suitelet 123456789 Test</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/sdf_pipeline_suitelet.js]</scriptfile>
+</suitelet>

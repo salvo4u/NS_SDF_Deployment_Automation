@@ -1,0 +1,10 @@
+<restlet scriptid="customscript_sdf_restlet">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SDF pipeline RESTlet</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/sdf_pipeline_restlet.js]</scriptfile>
+</restlet>
